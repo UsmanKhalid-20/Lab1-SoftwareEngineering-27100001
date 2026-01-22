@@ -8,7 +8,6 @@ public class Happy extends Mood {
     public Happy(Date date) {
         super(date);
     }
-
     @Override
     public String MoodType() {
         return "Happy";
